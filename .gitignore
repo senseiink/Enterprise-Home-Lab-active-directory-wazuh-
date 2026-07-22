@@ -1,0 +1,9 @@
+# Ignore environment variables and secrets
+.env
+*.key
+*.pem
+id_rsa*
+
+# OS generated files
+.DS_Store
+Thumbs.db
